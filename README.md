@@ -12,7 +12,6 @@
   <img alt="Game data not included" src="https://img.shields.io/badge/game%20data-not%20included-FF453A">
   <a href="https://github.com/chrissotraidis/padmint"><img alt="Build BallPad with PadMint" src="https://img.shields.io/badge/PadMint-build%20your%20own-3EB489"></a>
   <a href="https://discord.gg/xwHfUD2bxW"><img alt="Join the Discord community" src="https://img.shields.io/badge/Discord-Join%20the%20community-5865F2?logo=discord&amp;logoColor=white"></a>
-  <a href="https://discord.gg/UwhfwXx4C"><img alt="Join the BallPad Discord" src="https://img.shields.io/badge/Discord-BallPad%20community-5865F2?logo=discord&amp;logoColor=white"></a>
 </p>
 
 **Super Mario Strikers on iPhone and iPad, through the community native source port.**
@@ -200,9 +199,7 @@ upstream notices and record visible results and remaining failures.
 [Join the Discord](https://discord.gg/xwHfUD2bxW) for help and news. It is one
 community for BallPad and its sibling projects, such as KartPad, BlueWake and
 MeleePad. Ask about setup, building with PadMint and installing, share how it
-runs on your device, and hear about new releases first. The
-[BallPad community on Discord](https://discord.gg/UwhfwXx4C) is for discussion
-and testing feedback.
+runs on your device, and hear about new releases first.
 
 Found a bug? [Open an issue](https://github.com/chrissotraidis/ballpad/issues)
 with your device, its OS version and the steps that led to it.
